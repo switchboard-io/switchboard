@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "conformance": {
     "total": 175,
     "passing": 175,
@@ -19,28 +19,28 @@
   "benchmarks": [
     {
       "lang": "Node",
-      "nsPerEval": 469.0,
-      "throughput": 2132237
+      "nsPerEval": 693.9,
+      "throughput": 1441191
     },
     {
       "lang": ".NET",
-      "nsPerEval": 925.3,
-      "throughput": 1080747
+      "nsPerEval": 1000.1,
+      "throughput": 999889
     },
     {
       "lang": "Rust",
-      "nsPerEval": 1757.2,
-      "throughput": 569087
+      "nsPerEval": 1594.1,
+      "throughput": 627307
     },
     {
       "lang": "Go",
-      "nsPerEval": 2863.6,
-      "throughput": 349208
+      "nsPerEval": 2067.5,
+      "throughput": 483678
     },
     {
       "lang": "Python",
-      "nsPerEval": 5213.4,
-      "throughput": 191814
+      "nsPerEval": 4854.4,
+      "throughput": 205998
     }
   ],
   "buckets": [
