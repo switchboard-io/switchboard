@@ -1,27 +1,27 @@
 [
   {
     "lang": "Node",
-    "nsPerEval": 693.9,
-    "throughput": 1441191
+    "nsPerEval": 626.4,
+    "throughput": 1596310
   },
   {
     "lang": ".NET",
-    "nsPerEval": 1000.1,
-    "throughput": 999889
+    "nsPerEval": 1019.5,
+    "throughput": 980864
   },
   {
     "lang": "Rust",
-    "nsPerEval": 1594.1,
-    "throughput": 627307
+    "nsPerEval": 1771.3,
+    "throughput": 564567
   },
   {
     "lang": "Go",
-    "nsPerEval": 2067.5,
-    "throughput": 483678
+    "nsPerEval": 2103.2,
+    "throughput": 475474
   },
   {
     "lang": "Python",
-    "nsPerEval": 4854.4,
-    "throughput": 205998
+    "nsPerEval": 4902.0,
+    "throughput": 203999
   }
 ]
